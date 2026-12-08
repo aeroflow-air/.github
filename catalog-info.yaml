@@ -1,0 +1,20 @@
+# Backstage catalogue entry for this repo (ADR-0024, platform-handbook#123).
+# Discovered by the aeroflow-air Backstage instance (aeroflow-air/backstage).
+# Domains, Systems and the event-bus Resource live in platform-handbook/catalog/.
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: org-profile
+  title: GitHub organisation profile
+  description: >-
+    The aeroflow-air organisation profile (profile/README.md), shown on the
+    org's GitHub page.
+  annotations:
+    github.com/project-slug: aeroflow-air/.github
+  tags:
+    - documentation
+spec:
+  type: documentation
+  lifecycle: experimental
+  owner: group:platform
+  system: public-site
